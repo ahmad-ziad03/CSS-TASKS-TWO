@@ -1,0 +1,118 @@
+:root{
+    --brand-purple:#5b3df0;
+    --brand-orange:#ff7a1a;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#fff;
+}
+
+a {
+    cursor: pointer;
+}
+.navbar-brand span{
+    color:var(--brand-orange);
+}
+
+.btn-brand{
+    background-color:var(--brand-purple);
+    color:#fff;
+}
+
+.btn-brand:hover{
+    background-color:#4a30d4;
+    color:#fff;
+}
+
+.hero-badge{
+    background-color:#e9f9ef;
+    color:#1aa053;
+}
+
+.hero-img-wrap{
+    background: linear-gradient(180deg, #eaf3ff 0%, #eaf3ff 100%);
+    border-radius: 1.5rem;
+}
+
+.stat-icon{
+    width:56px;
+    height:56px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:1.4rem;
+}
+
+.course-thumb{
+    height:150px;
+    border-radius:.5rem .5rem 0 0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    font-weight:700;
+    font-size:1.1rem;
+}
+
+.nav-pills .nav-link.active{
+    background-color:transparent;
+    color:var(--brand-purple);
+    border-bottom:2px solid var(--brand-purple);
+    border-radius:0;
+}
+
+.nav-pills .nav-link{
+    color:#6c757d;
+    font-weight:500;
+}
+
+.badge-level{
+    font-weight:500;
+}
+
+.card-course:hover{
+    box-shadow:0 .5rem 1rem rgba(0,0,0,.08);
+    transform:translateY(-3px);
+    transition:.2s;
+}
+
+.price-tag{
+    font-weight:700;
+}
+
+@media (max-width: 991.98px){
+    .nav-item {
+        width: fit-content;
+    }
+    .navbar .navbar-collapse{
+        display:block !important;
+        flex-basis:100%;
+    }
+
+    .navbar-nav{
+        flex-direction:row;
+        flex-wrap:wrap;
+        justify-content:center;
+        width:100%;
+    }
+
+    .navbar-nav .nav-item{
+        text-align:center;
+    }
+
+    .navbar .d-flex{
+        flex-direction:column;
+        width:100%;
+        margin-top:.75rem;
+        gap:.5rem !important;
+    }
+
+    .navbar .d-flex .btn{
+        width:100%;
+    }
+    .navbar .d-flex .rounded-circle{
+        width:auto;
+    }
+}
